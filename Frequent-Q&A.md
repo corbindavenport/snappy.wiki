@@ -1,0 +1,5 @@
+### Why doesn't Snappy work in my browser?
+
+Snappy uses the [File System Access API](https://caniuse.com/native-filesystem-api) to save screenshots to a specified folder, as well as the [getDisplayMedia API](https://caniuse.com/mdn-api_mediadevices_getdisplaymedia) to capture screens, windows, and browser tabs. As of May 2023, the File System Access API is only fully supported on the desktop versions of Google Chrome and other Chromium-based browsers (Edge, Vivaldi, etc.)
+
+ which is only fully implemented in the desktop versions of Google Chrome and other Chromium-based browsers (Edge, Vivaldi, etc.), as of May 2023. It also uses the [getDisplayMedia API](https://caniuse.com/mdn-api_mediadevices_getdisplaymedia) to capture screens, windows, and browser tabs, which is more widely supported in desktop browsers, but unavailable on mobile platforms.

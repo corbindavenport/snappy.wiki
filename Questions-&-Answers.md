@@ -21,3 +21,7 @@ If you create a folder inside your device's cloud storage folder (e.g. OneDrive,
 ### How can I prevent notifications and other elements from covering the screenshot?
 
 This depends on the browser and operating system, but *generally*, selecting an individual window instead of a screen will hide content like system notifications.
+
+### Does Snappy require an internet connection?
+
+Snappy works offline after it is loaded for the first time. You can test it by disconnecting your device from all networks, and navigating to [thesnappy.app](https://thesnappy.app/) in your web browser.
